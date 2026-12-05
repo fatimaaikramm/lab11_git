@@ -10,8 +10,8 @@ transfer_seconds = total_megabits / upload_speed_mbps
 transfer_minutes = transfer_seconds / 60
 
 print("Student Name:", student_name)
-print("Total storage in mbs :", total_mb)
-print("Approx. total storage in gbs :", total_gb)
+print("Total storage(MBS) :", total_mb)
+print("Approx. total storage(GBS) :", total_gb)
 print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 
