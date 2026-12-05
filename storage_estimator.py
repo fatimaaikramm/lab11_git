@@ -1,4 +1,6 @@
-print("Storage Estimator")
+print("===================================")
+print("       STUDENT STORAGE ESTIMATOR")
+print("===================================")
 student_name = input("Enter your name: ")
 file_count = int(input("Enter number of files: "))
 average_size_mb = float(input("Enter average file size in MB: "))
